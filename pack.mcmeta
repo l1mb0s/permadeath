@@ -1,8 +1,8 @@
 {
 	"pack": {
-		"pack_format": 119,
+		"pack_format": 121,
 		"description": "Permadeath datapack",
-        "max_format": 119,
-        "min_format": 119
+        "max_format": 121,
+        "min_format": 121
 	}
 }
