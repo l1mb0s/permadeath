@@ -1,0 +1,102 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "minecraft:shield",
+          "modifier": [
+            {
+              "type": "set_count",
+              "count": 1
+            },
+            {
+              "type": "set_components",
+              "components": {
+                "minecraft:death_protection": {
+                  "death_effects": [
+                    {
+                      "type": "minecraft:clear_all_effects"
+                    },
+                    {
+                      "type": "minecraft:apply_effects",
+                      "effects": [
+                        {
+                          "id": "minecraft:unluck",
+                          "amplifier": 102,
+                          "duration": 10,
+                          "show_particles": false,
+                          "show_icon": false
+                        },
+                        {
+                          "id": "minecraft:regeneration",
+                          "amplifier": 1,
+                          "duration": 900,
+                          "show_particles": true,
+                          "show_icon": true
+                        },
+                        {
+                          "id": "minecraft:fire_resistance",
+                          "amplifier": 0,
+                          "duration": 900,
+                          "show_particles": true,
+                          "show_icon": true
+                        },
+                        {
+                          "id": "minecraft:absorption",
+                          "amplifier": 1,
+                          "duration": 100,
+                          "show_particles": true,
+                          "show_icon": false
+                        }
+                      ]
+                    },
+                    {
+                      "type": "minecraft:play_sound",
+                      "sound": "item.totem.use"
+                    }
+                  ]
+                },
+                "minecraft:banner_patterns": [
+                  {
+                    "pattern": "minecraft:half_horizontal",
+                    "color": "brown"
+                  },
+                  {
+                    "pattern": "minecraft:half_horizontal_bottom",
+                    "color": "brown"
+                  },
+                  {
+                    "pattern": "minecraft:flower",
+                    "color": "yellow"
+                  },
+                  {
+                    "pattern": "minecraft:triangles_top",
+                    "color": "yellow"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "banner_patterns"
+                  ]
+                },
+                "minecraft:rarity": "epic"
+              }
+            },
+            {
+              "type": "set_name",
+              "name": [
+                {
+                  "text": "Escudo de inmortalidad"
+                }
+              ],
+              "target": "item_name"
+            }
+          ]
+        } 
+      ]
+    }
+  ]
+}

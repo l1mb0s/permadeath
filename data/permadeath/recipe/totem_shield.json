@@ -1,0 +1,48 @@
+{
+  " #TODO ": "HAY QUE CAMBIAR LA RECETA",
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:diamond_block",
+    "t": "minecraft:totem_of_undying",
+    "s": "minecraft:shield"
+  },
+  "pattern": [
+    "WtW",
+    "WsW",
+    " W "
+  ],
+  "result": {
+    "id": "minecraft:shield",
+    "count": 1,
+    "components": {
+      "minecraft:death_protection": {
+        "death_effects": [
+          {"type": "minecraft:clear_all_effects"},
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {"id": "minecraft:unluck", "amplifier": 102, "duration": 10, "show_particles": false, "show_icon": false},
+              {"id": "minecraft:regeneration", "amplifier": 1, "duration": 900, "show_particles": true, "show_icon": true},
+              {"id": "minecraft:fire_resistance", "amplifier": 0, "duration": 900, "show_particles": true, "show_icon": true},
+              {"id": "minecraft:absorption", "amplifier": 1, "duration": 100, "show_particles": true, "show_icon": false}
+            ]
+          },
+          {"type": "minecraft:play_sound", "sound": "minecraft:item.totem.use"}
+        ]
+      },
+      "minecraft:banner_patterns": [
+        {"pattern": "minecraft:half_horizontal", "color": "brown"},
+        {"pattern": "minecraft:half_horizontal_bottom", "color": "brown"},
+        {"pattern": "minecraft:flower", "color": "yellow"},
+        {"pattern": "minecraft:triangles_top", "color": "yellow"}
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": ["banner_patterns"]
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:item_name": [{"text": "Escudo de inmortalidad"}]
+    }
+  },
+  "show_notification": true
+}
