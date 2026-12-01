@@ -1,0 +1,42 @@
+{
+  "criteria": {
+    "check_hand": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:entity_tags": {
+                  "all_of": ["weak_hands"]
+                }
+              }
+            },
+            {
+                "type": "minecraft:any_of",
+                "terms": [
+                    {
+                        "type": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "minecraft:entity_tags": {
+                            "all_of": ["iron_hands"]
+                            }
+                        }
+                    },
+                    "permadeath:holding_tool"
+                ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "permadeath:misc/weak_hands/remove_debuff"
+  },
+  "sends_telemetry_event": false
+}

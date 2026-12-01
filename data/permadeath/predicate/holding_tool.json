@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:equipment": {
+          "mainhand": {
+            "predicates": {
+              "minecraft:tool": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:equipment": {
+          "mainhand": {
+            "predicates": {
+              "minecraft:attribute_modifiers": {
+                "modifiers": {
+                  "contains": [
+                    {
+                      "attribute": [
+                        "minecraft:block_break_speed",
+                        "minecraft:mining_efficiency"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
