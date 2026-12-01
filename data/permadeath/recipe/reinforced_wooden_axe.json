@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:stick",
+    "X": "#minecraft:woods"
+  },
+  "pattern": [
+    "XX",
+    "X#",
+    " #"
+  ],
+  "result": {
+    "id": "minecraft:wooden_axe",
+    "components": {
+      "minecraft:item_name": "Hacha de madera reforzada",
+      "minecraft:max_damage": 100,
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "minecraft:base_attack_damage",
+          "amount": 7,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_knockback",
+          "id": "permadeath:reinforced_wood_knockback",
+          "amount": 0.5,
+          "operation": "add_value",
+          "slot": "mainhand",
+          "display": {
+            "type": "hidden"
+          }
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "minecraft:base_attack_speed",
+          "amount": -3.6,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:incorrect_for_wooden_tool",
+            "correct_for_drops": false
+          },
+          {
+            "blocks": "#minecraft:mineable/axe",
+            "speed": 3,
+            "correct_for_drops": true
+          }
+        ]
+      },
+      "minecraft:lore": [
+        {
+          "text": "Hacha con mayor durabilidad, daño y velocidad",
+          "color": "dark_gray",
+          "italic": false
+        },
+        {
+          "text": "Pesada para el combate",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ]
+    }
+  }
+}
