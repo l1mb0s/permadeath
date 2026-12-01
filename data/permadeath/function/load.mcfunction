@@ -1,0 +1,11 @@
+#BARRA DE VIDA
+scoreboard objectives add health health
+scoreboard objectives setdisplay list health
+
+#ESTRUCTURA STORAGES:
+#permadeath:data
+#{day:1,}
+#
+#
+
+execute unless data storage permadeath:data initialized run function permadeath:init/init

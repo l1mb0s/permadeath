@@ -1,0 +1,1 @@
+data merge storage permadeath:data {day:0,started:false,initialized:true}
