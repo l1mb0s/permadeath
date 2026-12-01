@@ -3,10 +3,11 @@
   "category": "equipment",
   "key": {
     "#": "minecraft:stick",
-    "X": "#minecraft:stone_tool_materials_cooked_stone"
+    "X": "#minecraft:stone_tool_materials_cooked_stone",
+    "S": "smooth_stone"
   },
   "pattern": [
-    "XX",
+    "SX",
     " #",
     " #"
   ],
