@@ -1,0 +1,7 @@
+{
+  "amount": 2,
+  "random_sequence": "minecraft:trade_set/weaponsmith/level_1",
+  "trades": [
+    "minecraft:smith/1/coal_emerald"
+  ]
+}
