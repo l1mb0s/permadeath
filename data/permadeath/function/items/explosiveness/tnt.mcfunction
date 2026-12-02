@@ -1,0 +1,1 @@
+$summon tnt ~ ~ ~ {fuse:0,explosion_power:$(explosiveness),block_state:{id:"minecraft:air"},owner:$(ownerUUID)}

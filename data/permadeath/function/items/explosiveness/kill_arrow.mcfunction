@@ -1,0 +1,1 @@
+kill @s[type=#arrows,tag=explosive_arrow]
