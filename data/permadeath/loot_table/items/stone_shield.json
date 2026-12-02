@@ -1,0 +1,42 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "shield",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Escudo de piedra",
+                                "minecraft:item_model": "stone_shield",
+                                "minecraft:max_damage": 90,
+                                "minecraft:blocks_attacks": {
+                                    "block_delay_seconds": 0.1,
+                                    "disable_cooldown_scale": 2,
+                                    "damage_reductions": [
+                                    {
+                                        "base": 2,
+                                        "factor": 0.55,
+                                        "horizontal_blocking_angle": 75
+                                    }
+                                    ],
+                                    "item_damage": {
+                                    "threshold": 1,
+                                    "base": 1,
+                                    "factor": 0.35
+                                    },
+                                    "block_sound": "minecraft:block.deepslate_bricks.break",
+                                    "disabled_sound": "minecraft:item.shield.break",
+                                    "bypassed_by": "#minecraft:bypasses_shield"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

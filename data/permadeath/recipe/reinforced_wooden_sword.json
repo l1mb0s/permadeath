@@ -15,7 +15,9 @@
     "components": {
       "minecraft:item_name": "Espada de madera reforzada",
       "minecraft:max_damage": 100,
-      "minecraft:enchantment_glint_override": true,
+      "minecraft:custom_model_data": {
+        "strings": ["reinforced"]
+      },
       "minecraft:attribute_modifiers": [
         {
           "type": "minecraft:attack_damage",

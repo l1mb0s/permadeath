@@ -1,0 +1,72 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "wooden_sword",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Espada de madera reforzada",
+                            "minecraft:max_damage": 100,
+                            "minecraft:custom_model_data": {
+                              "strings": ["reinforced"]
+                            },
+                            "minecraft:attribute_modifiers": [
+                              {
+                                "type": "minecraft:attack_damage",
+                                "id": "minecraft:base_attack_damage",
+                                "amount": 4,
+                                "operation": "add_value",
+                                "slot": "mainhand"
+                              },
+                              {
+                                "type": "minecraft:attack_knockback",
+                                "id": "permadeath:reinforced_wood_knockback",
+                                "amount": 0.5,
+                                "operation": "add_value",
+                                "slot": "mainhand",
+                                "display": {
+                                  "type": "hidden"
+                                }
+                              },
+                              {    
+                                "type": "minecraft:attack_speed",
+                                "id": "minecraft:base_attack_speed",
+                                "amount": -2.6,
+                                "operation": "add_value",
+                                "slot": "mainhand"
+                              }
+                            ],
+                            "minecraft:tool": {
+                              "rules": [
+                              {
+                                  "blocks": "minecraft:cobweb",
+                                  "speed": 15.0,
+                                  "correct_for_drops": true
+                              },
+                              {
+                                  "blocks": "#minecraft:sword_efficient",
+                                  "speed": 1.5
+                              }
+                              ],
+                              "damage_per_block": 2
+                          },
+                            "minecraft:lore": [
+                              {
+                                "text": "Espada con mayor durabilidad y daño",
+                                "color": "dark_gray",
+                                "italic": false
+                              }
+                            ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
