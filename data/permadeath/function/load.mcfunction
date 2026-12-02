@@ -9,3 +9,7 @@ scoreboard objectives setdisplay list health
 #
 
 execute unless data storage permadeath:data initialized run function permadeath:init/init
+
+#TICKS
+schedule clear permadeath:ticks/2t
+function permadeath:ticks/2t

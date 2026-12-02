@@ -1,0 +1,1 @@
+execute as @e[type=#arrows,tag=explosive_arrow] at @s run function permadeath:particles/explosive_arrow
