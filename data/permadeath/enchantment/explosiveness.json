@@ -1,0 +1,102 @@
+{
+    "description": "Explosividad",
+    "supported_items": [
+        "bow",
+        "crossbow"
+    ],
+    "primary_items": [
+        "bow",
+        "crossbow"
+    ],
+    "exclusive_set": [
+        "minecraft:piercing",
+        "minecraft:infinity",
+        "minecraft:mending"
+    ],
+    "weight": 2,
+    "max_level": 5,
+    "min_cost": {
+        "base": 23,
+        "per_level_above_first": 4
+    },
+    "max_cost": {
+        "base": 30,
+        "per_level_above_first": 6
+    },
+    "anvil_cost": 4,
+    "slots": [
+        "mainhand"
+    ],
+    "effects": {
+        "minecraft:item_damage": [
+            {
+                "requirements": [
+                ],
+                "effect": {
+                "type": "minecraft:add",
+                "value": {
+                    "type": "minecraft:linear",
+                    "base": 4,
+                    "per_level_above_first": 3
+                }
+                }
+            }
+        ],
+        "minecraft:projectile_spawned": [
+            {
+                "requirements": {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type": "#arrows"
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:run_function",
+                    "function": "permadeath:items/explosiveness/get_explosiveness"
+                }
+            }
+        ],
+        "minecraft:hit_block": [
+            {
+                "requirements": {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type": "#minecraft:arrows"
+                    }
+                },
+                "effect": {
+                    "type": "all_of",
+                    "effects": [
+                        {
+                            "type": "run_function",
+                            "function": "permadeath:items/explosiveness/summon_tnt"
+                        },
+                        {
+                            "type": "run_function",
+                            "function": "permadeath:items/explosiveness/kill_arrow"
+                        }
+                    ]
+                }
+            }
+        ],
+        "minecraft:post_attack": [
+            {
+                "requirements": {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "direct_attacker",
+                    "predicate": {
+                        "type": "#minecraft:arrows"
+                    }
+                },
+                "effect": {
+                    "type": "run_function",
+                    "function": "permadeath:items/explosiveness/summon_tnt"
+                },
+                "enchanted": "attacker",
+                "affected": "damaging_entity"
+            }
+        ]
+    }
+}
