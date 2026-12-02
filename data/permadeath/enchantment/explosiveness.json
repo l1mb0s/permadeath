@@ -1,12 +1,12 @@
 {
     "description": "Explosividad",
     "supported_items": [
-        "bow",
-        "crossbow"
+        "minecraft:bow",
+        "minecraft:crossbow"
     ],
     "primary_items": [
-        "bow",
-        "crossbow"
+        "minecraft:bow",
+        "minecraft:crossbow"
     ],
     "exclusive_set": [
         "minecraft:piercing",
@@ -30,25 +30,23 @@
     "effects": {
         "minecraft:item_damage": [
             {
-                "requirements": [
-                ],
                 "effect": {
-                "type": "minecraft:add",
-                "value": {
-                    "type": "minecraft:linear",
-                    "base": 4,
-                    "per_level_above_first": 3
-                }
+                    "type": "minecraft:add",
+                    "value": {
+                        "type": "minecraft:linear",
+                        "base": 4,
+                        "per_level_above_first": 3
+                    }
                 }
             }
         ],
         "minecraft:projectile_spawned": [
             {
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                        "type": "#arrows"
+                        "minecraft:entity_type": "#minecraft:arrows"
                     }
                 },
                 "effect": {
@@ -60,21 +58,21 @@
         "minecraft:hit_block": [
             {
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                        "type": "#minecraft:arrows"
+                        "minecraft:entity_type": "#minecraft:arrows"
                     }
                 },
                 "effect": {
-                    "type": "all_of",
+                    "type": "minecraft:all_of",
                     "effects": [
                         {
-                            "type": "run_function",
+                            "type": "minecraft:run_function",
                             "function": "permadeath:items/explosiveness/summon_tnt"
                         },
                         {
-                            "type": "run_function",
+                            "type": "minecraft:run_function",
                             "function": "permadeath:items/explosiveness/kill_arrow"
                         }
                     ]
@@ -84,14 +82,14 @@
         "minecraft:post_attack": [
             {
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "direct_attacker",
                     "predicate": {
-                        "type": "#minecraft:arrows"
+                        "minecraft:entity_type": "#minecraft:arrows"
                     }
                 },
                 "effect": {
-                    "type": "run_function",
+                    "type": "minecraft:run_function",
                     "function": "permadeath:items/explosiveness/summon_tnt"
                 },
                 "enchanted": "attacker",
