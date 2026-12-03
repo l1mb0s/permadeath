@@ -1,0 +1,27 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_11",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Unión básica",
+                                "!jukebox_playable": {},
+                                "custom_model_data": {
+                                    "strings": ["basic_joint"]
+                                },
+                                "custom_data": {"basic_joint":1},
+                                "max_stack_size": 64
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
