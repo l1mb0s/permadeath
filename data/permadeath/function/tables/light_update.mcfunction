@@ -12,3 +12,4 @@ execute positioned ~ ~1 ~ if predicate {type:"minecraft:location_check","predica
 execute positioned ~ ~1 ~ if predicate {type:"minecraft:location_check","predicate":{"light":{"light":{"min": 3}}}} run return run data merge entity @s {brightness:{sky:2,block:2}}
 
 execute positioned ~ ~1 ~ if predicate {type:"minecraft:location_check","predicate":{"light":{"light":{"min": 1}}}} run return run data merge entity @s {brightness:{sky:1,block:1}}
+data merge entity @s {brightness:{sky:0,block:0}}
