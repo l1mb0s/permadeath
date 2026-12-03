@@ -1,0 +1,1 @@
+$execute if items entity @s container.$(i) *[custom_data~{artificial:1b}] run item modify entity @s container.$(i) {type:"set_custom_data",tag:{artificial:0b}}

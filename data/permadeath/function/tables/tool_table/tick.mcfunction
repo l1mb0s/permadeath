@@ -12,4 +12,10 @@ execute if entity @s[tag=crafted_success] unless items block ~ ~ ~ container.16 
 
 #logica de crafteo
 execute if function permadeath:tables/tool_table/crafting/recipes/iron_sword/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_sword"}
+execute if function permadeath:tables/tool_table/crafting/recipes/iron_hoe/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_hoe"}
+execute if function permadeath:tables/tool_table/crafting/recipes/iron_pickaxe/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_pickaxe"}
+execute if function permadeath:tables/tool_table/crafting/recipes/iron_axe/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_axe"}
+execute if function permadeath:tables/tool_table/crafting/recipes/iron_shovel/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_shovel"}
+execute if function permadeath:tables/tool_table/crafting/recipes/iron_spear/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_spear"}
+
 execute if entity @s[tag=crafted_success] run function permadeath:tables/tool_table/clear_result
