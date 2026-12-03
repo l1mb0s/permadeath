@@ -13,3 +13,5 @@ execute unless data storage permadeath:data initialized run function permadeath:
 #TICKS
 schedule clear permadeath:ticks/2t
 function permadeath:ticks/2t
+schedule clear permadeath:ticks/10t
+function permadeath:ticks/10t

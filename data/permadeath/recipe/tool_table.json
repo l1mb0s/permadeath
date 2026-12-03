@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "#minecraft:wooden_tool_materials",
+    "X": "minecraft:iron_block"
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "id": "armor_stand",
+    "components": {
+      "minecraft:item_name": "Mesa de herramientas",
+      "minecraft:custom_model_data": {
+        "strings": [
+          "tool_table"
+        ]
+      },
+      "minecraft:entity_data": {
+        "id": "minecraft:armor_stand",
+        "NoGravity": true,
+        "Invulnerable": true,
+        "Silent": true,
+        "Tags": [
+          "tool_table",
+          "block"
+        ],
+        "Invisible": true,
+        "Marker": true,
+        "Small": true
+      }
+    },
+    "count": 1
+  }
+}

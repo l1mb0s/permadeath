@@ -1,0 +1,39 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "armor_stand",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Mesa de herramientas",
+                                "minecraft:custom_model_data": {
+                                    "strings": [
+                                    "tool_table"
+                                    ]
+                                },
+                                "minecraft:entity_data": {
+                                    "id": "minecraft:armor_stand",
+                                    "NoGravity": true,
+                                    "Invulnerable": true,
+                                    "Silent": true,
+                                    "Tags": [
+                                    "tool_table",
+                                    "block"
+                                    ],
+                                    "Invisible": true,
+                                    "Marker": true,
+                                    "Small": true
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
