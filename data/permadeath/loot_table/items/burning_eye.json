@@ -1,0 +1,36 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_11",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Ojo ardiente",
+                                "max_stack_size": 64,
+                                "rarity": "uncommon",
+                                "minecraft:lore": [
+                                    {"text":"Es usado para los","italic":false,"color":"gray"},
+                                    {"text":"teletransportadores","italic":false,"color":"gray"}
+                                ],
+                                "!jukebox_playable": {},
+                                "custom_model_data": {
+                                    "strings": [
+                                        "burning_eye"
+                                    ]
+                                },
+                                "custom_data": {
+                                    "burning_eye": true
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

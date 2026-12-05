@@ -17,5 +17,14 @@ execute if function permadeath:tables/tool_table/crafting/recipes/iron_pickaxe/c
 execute if function permadeath:tables/tool_table/crafting/recipes/iron_axe/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_axe"}
 execute if function permadeath:tables/tool_table/crafting/recipes/iron_shovel/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_shovel"}
 execute if function permadeath:tables/tool_table/crafting/recipes/iron_spear/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:iron_spear"}
+execute if function permadeath:tables/tool_table/crafting/recipes/iron_joint/check run return run function permadeath:tables/tool_table/give_loot {loot:"permadeath:items/iron_joint"}
+
+execute if function permadeath:tables/tool_table/crafting/recipes/diamond_sword/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:diamond_sword"}
+execute if function permadeath:tables/tool_table/crafting/recipes/diamond_hoe/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:diamond_hoe"}
+execute if function permadeath:tables/tool_table/crafting/recipes/diamond_pickaxe/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:diamond_pickaxe"}
+execute if function permadeath:tables/tool_table/crafting/recipes/diamond_axe/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:diamond_axe"}
+execute if function permadeath:tables/tool_table/crafting/recipes/diamond_shovel/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:diamond_shovel"}
+execute if function permadeath:tables/tool_table/crafting/recipes/diamond_spear/check run return run function permadeath:tables/tool_table/give_result {item:"minecraft:diamond_spear"}
+execute if function permadeath:tables/tool_table/crafting/recipes/diamond_joint/check run return run function permadeath:tables/tool_table/give_loot {loot:"permadeath:items/diamond_joint"}
 
 execute if entity @s[tag=crafted_success] run function permadeath:tables/tool_table/clear_result

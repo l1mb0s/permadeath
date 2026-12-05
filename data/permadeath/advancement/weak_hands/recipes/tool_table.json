@@ -26,7 +26,8 @@
   ],
   "rewards": {
     "recipes": [
-      "permadeath:tool_table"
+      "permadeath:tool_table",
+      "permadeath:basic_joint"
     ]
   }
 }

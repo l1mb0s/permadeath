@@ -58,7 +58,7 @@
                             "minecraft:lore": [
                               {
                                 "text": "Espada con mayor durabilidad y daño",
-                                "color": "dark_gray",
+                                "color": "gray",
                                 "italic": false
                               }
                             ]

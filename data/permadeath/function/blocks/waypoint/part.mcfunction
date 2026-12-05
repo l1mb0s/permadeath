@@ -1,0 +1,1 @@
+$summon block_display ~ ~ ~ {Tags:["part","block","waypoint"],block_state:{id:"$(b)"},brightness:{sky:15,block:15},transformation:{translation:[$(x)f,$(y)f,$(z)f],scale:[$(w)f,$(h)f,$(d)f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]}}

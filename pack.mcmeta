@@ -17,11 +17,107 @@
 			},
 			{
 				"namespace": "minecraft",
+				"path": "advancement/recipes/combat/iron_sword.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/tools/iron_shovel.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/tools/iron_axe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/tools/iron_pickaxe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/combat/iron_spear.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/tools/iron_hoe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/combat/diamond_sword.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/tools/diamond_shovel.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/tools/diamond_axe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/tools/diamond_pickaxe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/combat/diamond_spear.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement/recipes/tools/diamond_hoe.json"
+			},
+			{
+				"namespace": "minecraft",
 				"path": "recipe/stone_spear.json"
 			},
 			{
 				"namespace": "minecraft",
 				"path": "recipe/wooden_spear.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/iron_sword.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/iron_shovel.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/iron_axe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/iron_pickaxe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/iron_spear.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/iron_hoe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/diamond_sword.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/diamond_shovel.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/diamond_axe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/diamond_pickaxe.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/diamond_spear.json"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipe/diamond_hoe.json"
 			}
 		]
 	}

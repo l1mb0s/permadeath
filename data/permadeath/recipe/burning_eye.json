@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:blaze_powder",
+    "X": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "id": "music_disc_11",
+    "components": {
+      "minecraft:item_name": "Ojo ardiente",
+        "max_stack_size": 64,
+        "rarity": "uncommon",
+        "minecraft:lore": [
+            {"text":"Es usado para los","italic":false,"color":"gray"},
+            {"text":"teletransportadores","italic":false,"color":"gray"}
+        ],
+        "!jukebox_playable": {},
+        "custom_model_data": {
+            "strings": [
+                "burning_eye"
+            ]
+        },
+        "custom_data": {
+            "burning_eye": true
+        }
+    },
+    "count": 1
+  }
+}

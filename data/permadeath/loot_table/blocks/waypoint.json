@@ -1,0 +1,50 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "armor_stand",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Teletransportador",
+                                "minecraft:custom_model_data": {
+                                    "strings": [
+                                    "waypoint"
+                                    ]
+                                },
+                                "rarity":"epic",
+                                "minecraft:entity_data": {
+                                    "id": "minecraft:armor_stand",
+                                    "NoGravity": true,
+                                    "Invulnerable": true,
+                                    "Silent": true,
+                                    "Tags": [
+                                    "waypoint",
+                                    "block"
+                                    ],
+                                    "Invisible": true,
+                                    "Marker": true,
+                                    "Small": true
+                                },
+                                "lore": [
+                                    {"text":"Usar un conector para vincular","color":"gray","italic": false},
+                                    {"text":"dos teletransportadores","color":"gray","italic": false},
+                                    "",
+                                    {"text":"Usar ojos ardientes para","color":"gray","italic": false},
+                                    {"text":"activar el teletransportador","color":"gray","italic": false},
+                                    "",
+                                    {"text":"Renombrar los puntos","color":"gray","italic": false},
+                                    {"text":"con etiquetas","color":"gray","italic": false}
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

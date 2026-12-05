@@ -1,0 +1,1 @@
+$execute as @e[limit=3,sort=nearest,type=block_display,tag=part,tag=block,tag=waypoint] run function permadeath:blocks/part_light {light:$(light)}

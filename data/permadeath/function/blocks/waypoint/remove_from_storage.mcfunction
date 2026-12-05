@@ -1,0 +1,2 @@
+$execute unless predicate {type:"int_value_check",value:{type:"storage",storage:"permadeath:waypoints",path:"index.$(id).linked_with"},test:-1} run function permadeath:blocks/waypoint/unlink with storage permadeath:waypoints index.$(id)
+$data remove storage permadeath:waypoints index.$(id)

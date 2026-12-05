@@ -60,7 +60,7 @@
       "minecraft:lore": [
         {
           "text": "Pala con mayor durabilidad, daño y velocidad",
-          "color": "dark_gray",
+          "color": "gray",
           "italic": false
         }
       ]

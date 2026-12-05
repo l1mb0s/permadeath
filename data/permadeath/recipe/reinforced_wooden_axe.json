@@ -60,12 +60,12 @@
       "minecraft:lore": [
         {
           "text": "Hacha con mayor durabilidad, daño y velocidad",
-          "color": "dark_gray",
+          "color": "gray",
           "italic": false
         },
         {
           "text": "Pesada para el combate",
-          "color": "dark_gray",
+          "color": "gray",
           "italic": false
         }
       ]

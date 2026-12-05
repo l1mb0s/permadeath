@@ -1,0 +1,40 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_11",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Conector",
+                                "minecraft:max_damage": 16,
+                                "max_stack_size": 1,
+                                "rarity": "rare",
+                                "minecraft:lore": [
+                                    {"text":"Conecta a dos ","italic":false,"color":"gray"},
+                                    {"text":"teletransportadores","italic":false,"color":"gray"}
+                                    
+                                ],
+                                "!jukebox_playable": {},
+                                "custom_model_data": {
+                                    "strings": [
+                                        "waypoint_linker_off"
+                                    ]
+                                },
+                                "custom_data": {
+                                    "waypoint_linker": true,
+                                    "using": false,
+                                    "id": -1
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

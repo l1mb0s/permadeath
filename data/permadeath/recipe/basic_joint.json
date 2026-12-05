@@ -12,8 +12,18 @@
         "custom_model_data": {
         "strings": ["basic_joint"]
         },
+        "rarity":"common",
         "custom_data": {"basic_joint":1},
-        "max_stack_size": 64
+        "max_stack_size": 64,
+        "lore": [
+            {"text":"- Unión de hierro -","color":"gray","italic": false},
+            {"text":"Rodear con 4 lingotes de hierro","color":"gray","italic": false},
+            {"text":"en una mesa de herramientas","color":"gray","italic": false},
+            "",
+            {"text":"- Unión de diamante -","color":"gray","italic": false},
+            {"text":"Rodear con 4 diamantes en","color":"gray","italic": false},
+            {"text":"una mesa de herramientas","color":"gray","italic": false}
+        ]
     },
     "count": 3
   }

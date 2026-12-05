@@ -15,8 +15,14 @@
                                 "custom_model_data": {
                                     "strings": ["iron_joint"]
                                 },
+                                "rarity":"uncommon",
                                 "custom_data": {"iron_joint":1},
-                                "max_stack_size": 64
+                                "max_stack_size": 64,
+                                "lore": [
+                                    {"text":"Usar como material adicional al","color":"gray","italic": false},
+                                    {"text":"craftear herramientas de hierro","color":"gray","italic": false},
+                                    {"text":"en una mesa de herramientas","color":"gray","italic": false}
+                                ]
                             }
                         }
                     ]

@@ -1,7 +1,8 @@
 #BARRA DE VIDA
 scoreboard objectives add health health
 scoreboard objectives setdisplay list health
-
+#COOLDOWNS
+scoreboard objectives add cooldown.waypoint dummy
 
 execute unless data storage permadeath:data initialized run function permadeath:init/init
 

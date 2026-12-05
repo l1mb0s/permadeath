@@ -65,12 +65,12 @@
       "minecraft:lore": [
         {
           "text": "Pico con mayor durabilidad, daño y velocidad",
-          "color": "dark_gray",
+          "color": "gray",
           "italic": false
         },
         {
           "text": "Puede ser usado como hacha",
-          "color": "dark_gray",
+          "color": "gray",
           "italic": false
         }
       ]

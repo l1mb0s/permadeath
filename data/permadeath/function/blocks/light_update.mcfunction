@@ -1,0 +1,2 @@
+execute store result storage permadeath:temp light int 1 run function permadeath:blocks/get_light
+execute as @s[tag=waypoint] align xyz run function permadeath:blocks/waypoint/light_update with storage permadeath:temp

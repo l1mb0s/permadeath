@@ -1,0 +1,1 @@
+$data merge entity @s {brightness:{sky:$(light),block:$(light)}}
