@@ -9,8 +9,22 @@ $execute as @n[type=interaction,tag=waypoint] if predicate {type:"int_value_chec
 execute store result storage permadeath:temp safe int 1 run function permadeath:blocks/waypoint/check_if_broken with storage permadeath:temp
 execute if predicate {type:"int_value_check",value:{type:"storage",storage:"permadeath:temp",path:"safe"},test:0} run return fail
 
+data modify storage permadeath:temp indexes.id set from storage permadeath:temp last_id
+$data modify storage permadeath:temp indexes.linked_with set value $(id)
+
+function permadeath:blocks/waypoint/link_ranges_part with storage permadeath:temp indexes
+
+execute if predicate {type:"float_value_check",value:"permadeath:distance",test:{min:{type:"storage","storage":"permadeath:temp",path:"min_range"}}} run return run function permadeath:blocks/waypoint/range_fail
+
+
 data modify storage permadeath:temp link.a set from storage permadeath:temp last_id
 $data modify storage permadeath:temp link.b set value $(id)
 function permadeath:blocks/waypoint/link with storage permadeath:temp link
 playsound minecraft:block.beacon.activate block @a ~ ~ ~ 0.9 1.4
-$item modify entity @s[gamemode=!creative] weapon.$(hand) {type:"set_damage",damage:-1,add:true}
+
+execute as @s[gamemode=creative] run return 1
+
+$item modify entity @s weapon.$(hand) {type:"minecraft:set_damage",damage:-0.063,add:true}
+$execute unless items entity @s weapon.$(hand) *[minecraft:damage=16] run return 1
+execute at @s run playsound minecraft:entity.item.break player @a ~ ~ ~ 1 1
+$item replace entity @s weapon.$(hand) with air

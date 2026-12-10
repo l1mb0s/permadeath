@@ -6,9 +6,9 @@
     "X": "minecraft:ender_pearl"
   },
   "pattern": [
-    "###",
+    " # ",
     "#X#",
-    "###"
+    " # "
   ],
   "result": {
     "id": "music_disc_11",
@@ -30,6 +30,6 @@
             "burning_eye": true
         }
     },
-    "count": 1
+    "count": 2
   }
 }

@@ -1,0 +1,36 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_11",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Saco común",
+                                "!jukebox_playable": {},
+                                "custom_model_data": {
+                                    "strings": ["common_loot_sack"]
+                                },
+                                "rarity":"common",
+                                "custom_data": {"loot_sack":true,"type":"common","level":1},
+                                "max_stack_size": 16,
+                                "consumable": {
+                                    "consume_seconds": 1000000,
+                                    "animation":"none",
+                                    "has_consume_particles": false
+                                },
+                                "lore": [
+                                    {"text":"Click derecho para lootear","color":"gray","italic": false}
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

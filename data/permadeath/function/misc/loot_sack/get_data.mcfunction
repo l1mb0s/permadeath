@@ -1,0 +1,5 @@
+$execute if predicate {type:"int_value_check",value:$(hand_number),test:1} run data modify storage permadeath:temp loot_sack.type set from entity @s SelectedItem.components."minecraft:custom_data".type
+$execute if predicate {type:"int_value_check",value:$(hand_number),test:1} run data modify storage permadeath:temp loot_sack.level set from entity @s SelectedItem.components."minecraft:custom_data".level
+
+$execute if predicate {type:"int_value_check",value:$(hand_number),test:0} run data modify storage permadeath:temp loot_sack.type set from entity @s equipment.offhand.components."minecraft:custom_data".type
+$execute if predicate {type:"int_value_check",value:$(hand_number),test:0} run data modify storage permadeath:temp loot_sack.level set from entity @s equipment.offhand.components."minecraft:custom_data".level

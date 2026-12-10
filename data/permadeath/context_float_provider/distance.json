@@ -1,0 +1,18 @@
+{
+    "type": "sqrt",
+    "input": {
+        "type": "add",
+        "inputs": [
+            {
+                "type": "pow",
+                "exponent": 2,
+                "base": {"type": "sub", "left": {"type": "storage", "storage": "permadeath:temp", "path": "compute.distance.posA[0]"}, "right": {"type": "storage", "storage": "permadeath:temp", "path": "compute.distance.posB[0]"}}
+            },
+            {
+                "type": "pow",
+                "exponent": 2,
+                "base": {"type": "sub", "left": {"type": "storage", "storage": "permadeath:temp", "path": "compute.distance.posA[2]"}, "right": {"type": "storage", "storage": "permadeath:temp", "path": "compute.distance.posB[2]"}}
+            }
+        ]
+    }
+}

@@ -2,10 +2,12 @@
 execute unless block ~ ~ ~ #minecraft:replaceable run return run function permadeath:blocks/waypoint/cancel
 
 #convertir a entidad interaccion
-execute as @s[type=armor_stand] summon interaction run function permadeath:blocks/waypoint/create
+execute as @s[type=armor_stand] run summon interaction ~ ~ ~ {width:0.6,height:0.55,Tags:["waypoint","block","loading"]}
+execute as @s[type=armor_stand] run data modify entity @n[type=interaction,tag=waypoint,tag=loading] data set from entity @s data
+execute as @s[type=armor_stand] as @n[type=interaction,tag=waypoint,tag=loading] run function permadeath:blocks/waypoint/create
 execute as @s[type=armor_stand] run return run kill @s
 
-data merge entity @s {width:0.6,height:0.55,Tags:["waypoint","block"]}
+tag @s remove loading
 
 #colocar el slab
 setblock ~ ~ ~ minecraft:quartz_slab replace
@@ -19,6 +21,7 @@ function permadeath:blocks/light_update
 
 tag @s add converted
 
-data modify entity @s data.id set from storage permadeath:waypoints global_id
-data modify storage permadeath:waypoints global_id set compute default integer {type:"add",inputs:[{type:"storage",storage:"permadeath:waypoints",path:"global_id"},1]}
+execute if entity @s[nbt={data:{id:-1b}}] run data modify storage permadeath:waypoints global_id set compute default integer {type:"add",inputs:[{type:"storage",storage:"permadeath:waypoints",path:"global_id"},1]}
+execute if entity @s[nbt={data:{id:-1b}}] run data modify entity @s data.id set from storage permadeath:waypoints global_id
+
 function permadeath:blocks/waypoint/store_in_storage with entity @s data

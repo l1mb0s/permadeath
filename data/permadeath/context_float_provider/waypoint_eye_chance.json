@@ -1,0 +1,33 @@
+{
+    "type": "conditional",
+    "condition": {
+        "type": "int_value_check",
+        "value": {
+            "type": "storage",
+            "storage": "permadeath:temp",
+            "path": "compute.eye_chance.level"
+        },
+        "test": { "min": 10}
+    },
+    "on_false": 1,
+    "on_true": {
+        "type": "sub",
+        "left": 1,
+        "right": {
+            "type": "add",
+            "inputs": [
+                0.9,
+                {
+                    "type": "div",
+                    "left": -6,
+                    "right": {
+                        "type": "storage",
+                        "storage": "permadeath:temp",
+                        "path": "compute.eye_chance.level",
+                        "fallback": 10
+                    }
+                }
+            ]
+        }
+    }
+}

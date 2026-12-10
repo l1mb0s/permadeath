@@ -11,6 +11,7 @@
                             "type": "set_components",
                             "components": {
                                 "minecraft:item_name": "Mesa de herramientas",
+                                "max_stack_size": 64,
                                 "minecraft:custom_model_data": {
                                     "strings": [
                                     "tool_table"

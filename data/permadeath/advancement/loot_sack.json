@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "check_hand": {
+      "trigger": "using_item",
+      "conditions": {
+        "item": {
+            "predicates": {
+                "minecraft:custom_data": {
+                    "loot_sack": true
+                }
+            }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "permadeath:misc/loot_sack/on_consume"
+  },
+  "sends_telemetry_event": false
+}

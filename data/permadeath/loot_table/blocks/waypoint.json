@@ -11,6 +11,7 @@
                             "type": "set_components",
                             "components": {
                                 "minecraft:item_name": "Teletransportador",
+                                "max_stack_size": 64,
                                 "minecraft:custom_model_data": {
                                     "strings": [
                                     "waypoint"
@@ -28,7 +29,12 @@
                                     ],
                                     "Invisible": true,
                                     "Marker": true,
-                                    "Small": true
+                                    "Small": true,
+                                    "data": {
+                                        "id": -1,
+                                        "level": 0,
+                                        "xp": 0
+                                    }
                                 },
                                 "lore": [
                                     {"text":"Usar un conector para vincular","color":"gray","italic": false},

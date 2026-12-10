@@ -1,0 +1,4 @@
+$data modify storage permadeath:temp waypoint_data.text append value "\nNivel $(level) ($(xp)/$(max_xp) xp)\nRango: "
+$execute if predicate {type:"int_value_check",test:-1,value:$(range)} run data modify storage permadeath:temp waypoint_data.text append value "\n∞"
+$execute unless predicate {type:"int_value_check",test:-1,value:$(range)} run data modify storage permadeath:temp waypoint_data.text append value "\n$(range) bloques"
+$execute if predicate {type:"int_value_check",value:$(level),test:{min:10}} run data modify storage permadeath:temp waypoint_data.text append value "\nProbabilidad de consumo de ojo ardiente: $(eye)%"
