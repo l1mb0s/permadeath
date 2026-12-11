@@ -1,0 +1,1 @@
+$execute as @e[tag=!found] at @s run function permadeath:game/day_$(day)/entity_tick

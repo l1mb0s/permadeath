@@ -82,7 +82,10 @@
                     "banner_patterns"
                   ]
                 },
-                "minecraft:rarity": "epic"
+                "minecraft:rarity": "epic",
+                "minecraft:custom_data": {
+                  "totem_shield": true
+                }
               }
             },
             {

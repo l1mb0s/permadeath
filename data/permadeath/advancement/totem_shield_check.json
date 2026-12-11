@@ -1,0 +1,21 @@
+{
+    "criteria": {
+        "check_totem": {
+            "trigger": "used_totem",
+            "conditions": {
+                "item": {
+                    "items": "shield",
+                    "components": {
+                        "minecraft:custom_data": {
+                            "totem_shield": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "permadeath:misc/on_totem_shield_use"
+    },
+    "sends_telemetry_event": false
+}

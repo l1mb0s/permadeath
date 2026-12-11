@@ -1,0 +1,1 @@
+execute summon zombie run function permadeath:mobs/stone_zombie/load

@@ -1,0 +1,1 @@
+$function permadeath:game/day_$(day)/load

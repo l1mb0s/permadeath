@@ -1,0 +1,11 @@
+{
+    "criteria": {
+        "check_totem": {
+            "trigger": "used_totem"
+        }
+    },
+    "rewards": {
+        "function": "permadeath:misc/on_totem_use"
+    },
+    "sends_telemetry_event": false
+}
