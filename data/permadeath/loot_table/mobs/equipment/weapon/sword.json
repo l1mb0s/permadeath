@@ -1,0 +1,151 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition":
+        {
+          "type": "minecraft:random_chance",
+          "chance": {
+            "type": "minecraft:storage",
+            "storage": "permadeath:data",
+            "path": "equipment.weapon_chance"
+          }
+        },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wooden_sword",
+          "weight": 1,
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:storage",
+              "storage": "permadeath:data",
+              "path": "equipment.enchant_levels"
+            },
+            "options": "#minecraft:on_mob_spawn_equipment",
+            "condition":
+              {
+                "type": "minecraft:random_chance",
+                "chance": {
+                  "type": "minecraft:storage",
+                  "storage": "permadeath:data",
+                  "path": "equipment.enchant_chance"
+                }
+              }
+          },
+          "condition":
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:storage",
+                "storage": "permadeath:data",
+                "path": "equipment.tier"
+              },
+              "test": 1
+            }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone_sword",
+          "weight": 1,
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:storage",
+              "storage": "permadeath:data",
+              "path": "equipment.enchant_levels"
+            },
+            "options": "#minecraft:on_mob_spawn_equipment",
+            "condition":
+              {
+                "type": "minecraft:random_chance",
+                "chance": {
+                  "type": "minecraft:storage",
+                  "storage": "permadeath:data",
+                  "path": "equipment.enchant_chance"
+                }
+              }
+          },
+          "condition":
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:storage",
+                "storage": "permadeath:data",
+                "path": "equipment.tier"
+              },
+              "test": 2
+            }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "weight": 1,
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:storage",
+              "storage": "permadeath:data",
+              "path": "equipment.enchant_levels"
+            },
+            "options": "#minecraft:on_mob_spawn_equipment",
+            "condition":
+              {
+                "type": "minecraft:random_chance",
+                "chance": {
+                  "type": "minecraft:storage",
+                  "storage": "permadeath:data",
+                  "path": "equipment.enchant_chance"
+                }
+              }
+          },
+          "condition":
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:storage",
+                "storage": "permadeath:data",
+                "path": "equipment.tier"
+              },
+              "test": 3
+            }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "weight": 1,
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:storage",
+              "storage": "permadeath:data",
+              "path": "equipment.enchant_levels"
+            },
+            "options": "#minecraft:on_mob_spawn_equipment",
+            "condition":
+              {
+                "type": "minecraft:random_chance",
+                "chance": {
+                  "type": "minecraft:storage",
+                  "storage": "permadeath:data",
+                  "path": "equipment.enchant_chance"
+                }
+              }
+          },
+          "condition":
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:storage",
+                "storage": "permadeath:data",
+                "path": "equipment.tier"
+              },
+              "test": 4
+            }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+execute summon stray run function permadeath:mobs/ruby_squad/stray/load

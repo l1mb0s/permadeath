@@ -1,0 +1,33 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_11",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "minecraft:item_name": "Unión de rubí",
+                                "!jukebox_playable": {},
+                                "custom_model_data": {
+                                    "strings": ["ruby_joint"]
+                                },
+                                "rarity":"uncommon",
+                                "custom_data": {"ruby_joint":1},
+                                "max_stack_size": 64,
+                                "lore": [
+                                    {"text":"Usar como material adicional al","color":"gray","italic": false},
+                                    {"text":"craftear herramientas de rubí","color":"gray","italic": false},
+                                    {"text":"en una mesa de rubí","color":"gray","italic": false}
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

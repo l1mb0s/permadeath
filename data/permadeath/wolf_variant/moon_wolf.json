@@ -1,0 +1,14 @@
+{
+    "assets": {
+        "tame": "minecraft:entity/wolf/moon_wolf_tame",
+        "angry": "minecraft:entity/wolf/moon_wolf_angry",
+        "wild": "minecraft:entity/wolf/moon_wolf"
+    },
+    "baby_assets": {
+        "tame": "minecraft:entity/wolf/moon_wolf_tame_baby",
+        "angry": "minecraft:entity/wolf/moon_wolf_angry_baby",
+        "wild": "minecraft:entity/wolf/moon_wolf_baby"
+    },
+    "spawn_conditions": [
+    ]
+}

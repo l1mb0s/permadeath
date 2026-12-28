@@ -1,0 +1,1 @@
+$return run compute default integer {type:"min",inputs:[{type:"storage","storage":"permadeath:waypoints",path:"index.$(id).level"},{type:"storage","storage":"permadeath:waypoints",path:"index.$(linked_with).level"}]}

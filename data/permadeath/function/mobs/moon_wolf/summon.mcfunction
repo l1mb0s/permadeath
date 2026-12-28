@@ -1,0 +1,1 @@
+execute summon wolf run function permadeath:mobs/moon_wolf/load

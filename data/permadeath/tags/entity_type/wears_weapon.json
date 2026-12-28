@@ -1,0 +1,20 @@
+{
+    "values": [
+        "zombie",
+        "zombie_villager",
+        "husk",
+        "drowned",
+        "skeleton",
+        "stray",
+        "bogged",
+        "parched",
+        "piglin",
+        "zombified_piglin",
+        "wither_skeleton",
+        "vindicator",
+        "vex",
+        "pillager",
+        "piglin_brute",
+        "illusioner"
+    ]
+}

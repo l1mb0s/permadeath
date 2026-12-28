@@ -1,0 +1,34 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_13",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "!jukebox_playable": {},
+                                "item_name": "Pantalones de rubí viejos",
+                                "item_model": "minecraft:old_ruby_leggings",
+                                "max_damage": 675,
+                                "damage": 675,
+                                "!repairable": {},
+                                "max_stack_size": 1,
+                                "lore": [
+                                    {"text":"Combinar con un rubí en una","italic":false,"color":"gray"},
+                                    {"text":"mesa de rubí para arreglar","italic":false,"color":"gray"}
+                                ],
+                                "custom_data": {
+                                    "old_ruby_armor": true
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

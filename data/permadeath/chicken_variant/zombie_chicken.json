@@ -1,0 +1,7 @@
+{
+  "asset_id": "entity/chicken/chicken_zombie",
+  "baby_asset_id": "entity/chicken/chicken_zombie_baby",
+  "model": "normal",
+  "spawn_conditions": [
+  ]
+}

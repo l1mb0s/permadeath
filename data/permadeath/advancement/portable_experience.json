@@ -1,0 +1,20 @@
+{
+    "criteria": {
+        "using_item": {
+            "trigger": "using_item",
+            "conditions": {
+                "item": {
+                    "items": "music_disc_5",
+                    "predicates": {
+                        "custom_data": {
+                            "portable_xp": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "permadeath:misc/portable_experience/on_consume"
+    }
+}

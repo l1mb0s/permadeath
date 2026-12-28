@@ -1,0 +1,1 @@
+execute summon chicken run function permadeath:mobs/zombie_chicken/load

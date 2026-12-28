@@ -1,0 +1,44 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "minecraft:armor_stand",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "Spawner portable",
+                "minecraft:entity_data": {
+                  "id": "minecraft:armor_stand",
+                  "NoGravity": true,
+                  "Silent": true,
+                  "Invulnerable": true,
+                  "Small": true,
+                  "Marker": true,
+                  "Invisible": true,
+                  "Tags": [
+                    "portable_spawner",
+                    "block"
+                  ],
+                  "data": {}
+                },
+                "minecraft:custom_model_data": {
+                  "strings": [
+                    "portable_spawner"
+                  ]
+                },
+                "rarity": "common"
+              }
+            }
+            
+          ]
+          
+        }
+      ]
+    }
+  ]
+}

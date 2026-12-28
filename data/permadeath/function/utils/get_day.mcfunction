@@ -1,0 +1,1 @@
+tellraw @s [{"text":"El día actual es "},{"storage":"permadeath:data",nbt:"day","color":"red"}]

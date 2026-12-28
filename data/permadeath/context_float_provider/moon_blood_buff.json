@@ -1,0 +1,33 @@
+{
+    "type": "add",
+    "inputs": [
+        {
+            "type": "sub",
+            "left": 1,
+            "right": {
+                "type": "pow",
+                "exponent": 0.15,
+                "base": {
+                    "type": "storage",
+                    "storage": "permadeath:temp",
+                    "path": "moon_blood_percentage"
+                }
+            }
+        },
+        {
+            "type": "div",
+            "left": 1,
+            "right": {
+                "type": "add",
+                "inputs": [
+                    2,
+                    {
+                        "type": "storage",
+                        "storage": "permadeath:temp",
+                        "path": "moon_blood_percentage"
+                    }
+                ]
+            }
+        }
+    ]
+}

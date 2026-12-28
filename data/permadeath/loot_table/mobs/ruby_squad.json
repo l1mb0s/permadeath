@@ -1,0 +1,155 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "condition": {
+                "type": "random_chance_with_enchanted_bonus",
+                "unenchanted_chance": 0.025,
+                "enchantment": "looting",
+                "enchanted_chance": {
+                    "type": "linear",
+                    "base": 0.1,
+                    "per_level_above_first": 0.025
+                }
+            },
+            "entries": [
+                {
+                    "type": "loot_table",
+                    "value": "permadeath:items/ruby"
+                }
+            ]
+        },
+        {
+            "rolls": 1,
+            "condition": {
+                "type": "entity_properties",
+                "entity": "this",
+                "predicate": {"entity_type": "stray"}
+            },
+            "entries": [
+                {
+                    "type": "group",
+                    "children": [
+                        {
+                            "type": "loot_table",
+                            "value": "minecraft:entities/stray"
+                        },
+                        {
+                            "type": "loot_table",
+                            "value": "permadeath:items/old_ruby_set/converted/leggings",
+                            "condition": {
+                                "type": "random_chance_with_enchanted_bonus",
+                                "unenchanted_chance": 0.025,
+                                "enchantment": "looting",
+                                "enchanted_chance": {
+                                    "type": "linear",
+                                    "base": 0.1,
+                                    "per_level_above_first": 0.025
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "rolls": 1,
+            "condition": {
+                "type": "entity_properties",
+                "entity": "this",
+                "predicate": {"entity_type": "zombified_piglin"}
+            },
+            "entries": [
+                {
+                    "type": "group",
+                    "children": [
+                        {
+                            "type": "loot_table",
+                            "value": "minecraft:entities/zombified_piglin"
+                        },
+                        {
+                            "type": "loot_table",
+                            "value": "permadeath:items/old_ruby_set/converted/helmet",
+                            "condition": {
+                                "type": "random_chance_with_enchanted_bonus",
+                                "unenchanted_chance": 0.025,
+                                "enchantment": "looting",
+                                "enchanted_chance": {
+                                    "type": "linear",
+                                    "base": 0.1,
+                                    "per_level_above_first": 0.025
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "rolls": 1,
+            "condition": {
+                "type": "entity_properties",
+                "entity": "this",
+                "predicate": {"entity_type": "piglin_brute"}
+            },
+            "entries": [
+                {
+                    "type": "group",
+                    "children": [
+                        {
+                            "type": "loot_table",
+                            "value": "minecraft:entities/piglin_brute"
+                        },
+                        {
+                            "type": "loot_table",
+                            "value": "permadeath:items/old_ruby_set/converted/chestplate",
+                            "condition": {
+                                "type": "random_chance_with_enchanted_bonus",
+                                "unenchanted_chance": 0.025,
+                                "enchantment": "looting",
+                                "enchanted_chance": {
+                                    "type": "linear",
+                                    "base": 0.1,
+                                    "per_level_above_first": 0.025
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "rolls": 1,
+            "condition": {
+                "type": "entity_properties",
+                "entity": "this",
+                "predicate": {"entity_type": "zombie"}
+            },
+            "entries": [
+                {
+                    "type": "group",
+                    "children": [
+                        {
+                            "type": "loot_table",
+                            "value": "minecraft:entities/zombie"
+                        },
+                        {
+                            "type": "loot_table",
+                            "value": "permadeath:items/old_ruby_set/converted/boots",
+                            "condition": {
+                                "type": "random_chance_with_enchanted_bonus",
+                                "unenchanted_chance": 0.015,
+                                "enchantment": "looting",
+                                "enchanted_chance": {
+                                    "type": "linear",
+                                    "base": 0.075,
+                                    "per_level_above_first": 0.02
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

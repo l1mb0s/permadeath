@@ -1,0 +1,1 @@
+return run function permadeath:tables/ruby_table/crafting/match_next

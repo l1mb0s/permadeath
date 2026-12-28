@@ -1,14 +1,21 @@
+#TEMPORAL
+scoreboard objectives add tempData1 dummy
+
 #BARRA DE VIDA
 scoreboard objectives add health health
 scoreboard objectives setdisplay list health
+
 #CONTADORES
 scoreboard objectives add deathCount deathCount
 scoreboard objectives add totemCount dummy
 scoreboard objectives add shieldTotemCount dummy
+scoreboard objectives add meteor_age dummy
 
 #COOLDOWNS
 scoreboard objectives add cooldown.waypoint dummy
 scoreboard objectives add cooldown.loot_sack dummy
+scoreboard objectives add cooldown.portable_xp dummy
+scoreboard objectives add cooldown.breeding dummy
 
 execute unless data storage permadeath:data initialized run function permadeath:init/init
 

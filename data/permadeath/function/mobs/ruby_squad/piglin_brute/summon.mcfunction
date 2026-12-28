@@ -1,0 +1,1 @@
+execute summon piglin_brute run function permadeath:mobs/ruby_squad/piglin_brute/load

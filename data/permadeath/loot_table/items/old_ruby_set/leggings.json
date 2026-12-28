@@ -1,0 +1,40 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_13",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "!jukebox_playable": {},
+                                "item_name": "Pantalones de rubí viejos",
+                                "item_model": "minecraft:old_ruby_leggings",
+                                "max_damage": 675,
+                                "damage": 0,
+                                "!repairable": {},
+                                "max_stack_size": 1,    
+                                "equippable": {
+                                    "slot": "legs",
+                                    "asset_id": "minecraft:old_ruby",
+                                    "equip_sound": "item.armor.equip_diamond",
+                                    "dispensable": true,
+                                    "swappable": true,
+                                    "damage_on_hurt": true
+                                },
+                                "attribute_modifiers": [
+                                    { "id": "minecraft:armor.leggings", "type": "armor", "amount": 8.0, "operation": "add_value", "slot": "legs"},
+                                    { "id": "minecraft:armor.leggings", "type": "armor_toughness", "amount": 4.5, "operation": "add_value", "slot": "legs"}
+                                ],
+                                "enchantable": { "value": 20 }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

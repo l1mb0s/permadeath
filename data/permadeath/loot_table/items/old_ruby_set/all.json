@@ -1,0 +1,28 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {"type": "loot_table", "value": "permadeath:items/old_ruby_set/boots"}
+            ]
+        },
+        {
+            "rolls": 1,
+            "entries": [
+                {"type": "loot_table", "value": "permadeath:items/old_ruby_set/leggings"}
+            ]
+        },
+        {
+            "rolls": 1,
+            "entries": [
+                {"type": "loot_table", "value": "permadeath:items/old_ruby_set/chestplate"}
+            ]
+        },
+        {
+            "rolls": 1,
+            "entries": [
+                {"type": "loot_table", "value": "permadeath:items/old_ruby_set/helmet"}
+            ]
+        }
+    ]
+}

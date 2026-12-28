@@ -1,0 +1,34 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_cat",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "!jukebox_playable": {},
+                                "item_name": "Pechera de rubí vieja",
+                                "item_model": "minecraft:old_ruby_chestplate",
+                                "max_damage": 700,
+                                "damage": 700,
+                                "!repairable": {},
+                                "max_stack_size": 1,
+                                "lore": [
+                                    {"text":"Combinar con un rubí en una","italic":false,"color":"gray"},
+                                    {"text":"mesa de rubí para arreglar","italic":false,"color":"gray"}
+                                ],
+                                "custom_data": {
+                                    "old_ruby_armor": true
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

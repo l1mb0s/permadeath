@@ -1,0 +1,1 @@
+execute summon zombified_piglin run function permadeath:mobs/ruby_squad/pigman/load

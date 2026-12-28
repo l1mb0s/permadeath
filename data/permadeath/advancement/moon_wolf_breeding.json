@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "parent_moon_blood": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "wolf"}
+        },
+        "parent": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {"nbt": {
+            "Tags": ["moon_wolf"]
+          }}
+        }
+      }
+    },
+    "partner_moon_blood": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {"entity_type": "wolf"}
+        },
+        "parent": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {"nbt": {
+            "Tags": ["moon_wolf"]
+          }}
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "parent_moon_blood",
+      "partner_moon_blood"
+    ]
+  ],
+  "rewards": {
+    "function": "permadeath:mobs/moon_wolf/on_breed_advancement"
+  }
+}

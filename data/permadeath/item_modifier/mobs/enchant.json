@@ -1,0 +1,19 @@
+
+  {
+    "type": "minecraft:enchant_with_levels",
+    "levels": {
+      "type": "minecraft:storage",
+      "storage": "permadeath:data",
+      "path": "equipment.enchant_levels"
+    },
+    "options": "#minecraft:on_mob_spawn_equipment",
+    "condition":
+      {
+        "type": "minecraft:random_chance",
+        "chance": {
+          "type": "minecraft:storage",
+          "storage": "permadeath:data",
+          "path": "equipment.enchant_chance"
+        }
+      }
+  }

@@ -1,0 +1,1 @@
+execute summon zombie run function permadeath:mobs/ruby_squad/zombie/load

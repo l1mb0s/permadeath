@@ -3,12 +3,13 @@
   "category": "equipment",
   "key": {
     "#": "#minecraft:wooden_tool_materials",
-    "X": "minecraft:iron_block"
+    "X": "minecraft:iron_block",
+    "S": "stone"
   },
   "pattern": [
-    "###",
+    "#S#",
     "#X#",
-    "###"
+    "#S#"
   ],
   "result": {
     "id": "armor_stand",

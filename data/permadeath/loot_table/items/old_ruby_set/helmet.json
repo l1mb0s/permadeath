@@ -1,0 +1,40 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "music_disc_blocks",
+                    "modifier": [
+                        {
+                            "type": "set_components",
+                            "components": {
+                                "!jukebox_playable": {},
+                                "item_name": "Casco de rubí viejo",
+                                "item_model": "minecraft:old_ruby_helmet",
+                                "max_damage": 465,
+                                "damage": 0,
+                                "!repairable": {},
+                                "max_stack_size": 1,    
+                                "equippable": {
+                                    "slot": "head",
+                                    "asset_id": "minecraft:old_ruby",
+                                    "equip_sound": "item.armor.equip_diamond",
+                                    "dispensable": true,
+                                    "swappable": true,
+                                    "damage_on_hurt": true
+                                },
+                                "attribute_modifiers": [
+                                    { "id": "minecraft:armor.helmet", "type": "armor", "amount": 4.5, "operation": "add_value", "slot": "head"},
+                                    { "id": "minecraft:armor.helmet", "type": "armor_toughness", "amount": 4.5, "operation": "add_value", "slot": "head"}
+                                ],
+                                "enchantable": { "value": 20 }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
