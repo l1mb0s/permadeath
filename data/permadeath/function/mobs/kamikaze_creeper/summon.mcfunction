@@ -1,0 +1,1 @@
+execute summon creeper run function permadeath:mobs/kamikaze_creeper/load

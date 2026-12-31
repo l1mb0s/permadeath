@@ -1,4 +1,5 @@
 tag @s add moon_wolf
+tag @s add custom_mob
 data modify entity @s variant set value "permadeath:moon_wolf"
 
 effect give @s strength infinite 0

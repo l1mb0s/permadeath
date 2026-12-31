@@ -10,6 +10,7 @@ scoreboard objectives add deathCount deathCount
 scoreboard objectives add totemCount dummy
 scoreboard objectives add shieldTotemCount dummy
 scoreboard objectives add meteor_age dummy
+scoreboard objectives add fishing_rod minecraft.used:fishing_rod
 
 #COOLDOWNS
 scoreboard objectives add cooldown.waypoint dummy

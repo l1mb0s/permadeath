@@ -1,0 +1,21 @@
+{
+    "description": "Pesca infernal",
+    "max_level": 1,
+    "anvil_cost": 10,
+    "supported_items": "fishing_rod",
+    "primary_items": "fishing_rod",
+    "slots": ["hand"],
+    "min_cost": {"base": 99, "per_level_above_first": 99},
+    "max_cost": {"base": 99, "per_level_above_first": 99},
+    "effects": {
+        "tick": [
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "permadeath:misc/lava_rod/enchantment_tick"
+                }
+            }
+        ]
+    },
+    "weight": 1
+}

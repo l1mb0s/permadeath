@@ -30,3 +30,14 @@ execute as @e[type=item,tag=!item_found,nbt={Item:{id:"minecraft:music_disc_boun
 
 #ETIQUETAR A ITEMS PARA NO DETECTAR MAS DE UNA VEZ
 tag @e[type=item,tag=!item_found] add item_found
+
+#OTROS TICKS
+#LAVA ROD
+execute as @e[type=fishing_bobber,tag=lava_rod_bobber,sort=arbitrary] at @s run function permadeath:misc/lava_rod/tick
+execute as @e[type=marker,tag=lava_rod_marker,sort=arbitrary] at @s run function permadeath:misc/lava_rod/marker_tick with entity @s data
+#KAMIKAZE MOBS
+execute as @e[type=zombie,sort=arbitrary,tag=kamikaze_zombie] at @s run function permadeath:mobs/kamikaze_zombie/tick
+execute at @e[type=item,sort=arbitrary,nbt={Item:{id:"minecraft:stone",components:{"minecraft:custom_data":{"turn_tnt":true}}}}] run summon tnt
+kill @e[type=item,sort=arbitrary,nbt={Item:{id:"minecraft:stone",components:{"minecraft:custom_data":{"turn_tnt":true}}}}]
+#KAMIKAZE EN JUGADORES
+execute as @a if items entity @s armor.head *[custom_data~{troll_mask:true}] at @s run function permadeath:misc/troll_mask

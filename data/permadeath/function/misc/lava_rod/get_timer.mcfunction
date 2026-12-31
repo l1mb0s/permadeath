@@ -1,0 +1,4 @@
+data modify storage permadeath:temp fishing_bobber.lure set from entity @s data.lure
+data modify entity @s data.lava_timer set compute default integer {type:"sub",left:{type:"minecraft:uniform",min:100,max:1000},right:{type:"mul",inputs:[100,{type:"storage",storage:"permadeath:temp",path:"fishing_bobber.lure"}]}}
+data modify storage permadeath:temp fishing_bobber.lava_timer set from entity @s data.lava_timer
+execute if predicate {type:"int_value_check",value:{type:"storage",fallback:1,storage:"permadeath:temp",path:"fishing_bobber.lava_timer"},test:{max:20}} run function permadeath:misc/lava_rod/get_timer
